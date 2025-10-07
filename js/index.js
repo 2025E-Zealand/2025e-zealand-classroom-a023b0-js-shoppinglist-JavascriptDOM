@@ -34,6 +34,6 @@ function deleteLiElement(liElement) {
     liElement.parentNode.removeChild(liElement);
   }
 }
-const itemToDelete = document.getElementById("2"); // fx Beer
+const itemToDelete = document.getElementById("2"); 
 deleteLiElement(itemToDelete);
 
